@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "397123621373",
+    "project_id": "smart-note-app-79f1b",
+    "storage_bucket": "smart-note-app-79f1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:397123621373:android:a025815e5d6aae3cedc994",
+        "android_client_info": {
+          "package_name": "com.smartnote.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA08SjdZ2VpV0wIXQ518t4Pa9O4B7JO0dE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
